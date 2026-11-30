@@ -15,16 +15,16 @@
         private double scoreMultiplier = 1.0;
         
         // --- PENYIMPAN KOIN SAAT PAUSE ---
-            private List<CoinSoal> koinTersimpan = new ArrayList<>();
-            private List<int[]> posisiKoinTersimpan = new ArrayList<>();
+        private List<CoinSoal> koinTersimpan = new ArrayList<>();
+        private List<int[]> posisiKoinTersimpan = new ArrayList<>();
         // --- STATUS GAME OVER ---
         private boolean isGameOver = false;
         
         // --- VARIABEL SPAWNER KOIN (PSIKOLOGI FLOW & RECOVERY) ---
-        private int jedaSpawnKoin = 160;      // Jeda awal santai (~3,6 detik) untuk orientasi
-        private int timerSpawn = 45;          // Koin pertama segera menyapa agar tidak menunggu lama
-        private int kecepatanKoinSaatIni = 2; // Laju gerak awal lembut (1 px/frame)
-        private int streakKecepatan = 0;      // Dihitung dari jawaban benar berturut-turut
+        private int jedaSpawnKoin = 160;      
+        private int timerSpawn = 45;          
+        private int kecepatanKoinSaatIni = 2; 
+        private int streakKecepatan = 0;      
         
         // --- JALUR RENANG KOIN (3 LANES ANTI-BERTUMPUK) ---
         private int[] jalurY = {115, 225, 330};
@@ -58,9 +58,7 @@
             
             setPaintOrder(
                 TutorialDialog.class,        
-            
                 FloatingMessage.class,
-            
                 BtnBackPause.class,
                 BtnMainMenu.class,
                 GameOverDB.class,
@@ -133,7 +131,7 @@
             if (!isGameOver) {
                 scrollBackground();   
                 if (!isPaused) {
-                           // Berhenti saat pause
+                    // Berhenti saat pause
                     munculkanKoinBertahap();     // Berhenti saat pause
                     sistemMengetikDanMenembak(); // Berhenti saat pause
                     efekGetarObjek();            // Berhenti saat pause
